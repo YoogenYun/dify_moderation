@@ -1,0 +1,21 @@
+[project]
+name = "dify-moderation"
+version = "0.1.0"
+description = "Dify 敏感内容审计 API 扩展"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.109.0",
+    "uvicorn>=0.27.0",
+    "flashtext>=2.5",
+    "pydantic>=2.0",
+    "pydantic-settings>=2.0",
+]
+
+[project.optional-dependencies]
+dev = []
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/dify_moderation"]
+
+[tool.hatch.build.targets.wheel.packages]
+root = "src"
